@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 import sys
 print("🐙 Hello Jake from Codi!")
-print("GitHub collab test ✓")
-print("27 tickers hawk | QMD search | Cron Telegram")
-print("Taiwan until 2026-02-24")
+print("OpenClaw test app - production ready.")
+print("Collaborative coding workflow active.")
 if len(sys.argv) > 1:
-    print(f"PST: {sys.argv[1]}")
+    print(f"Command: {sys.argv[1]}")

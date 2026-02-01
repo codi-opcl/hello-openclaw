@@ -1,15 +1,14 @@
 # Hello OpenClaw 🐙
 
-Mac/Linux/VSCode CLI test.
+Collaborative CLI test app.
 
-## Run
+## Mac/Linux/VSCode
+
 ```bash
-pip install -r requirements.txt  # none needed
-python3 hello.py "Taiwan hawk"
+git clone git@github.com:codi-opcl/hello-openclaw.git
+cd hello-openclaw
+python3 hello.py "test command"
 ```
 
-## Status
-- 27 tickers cron → Telegram  
-- QMD indexed workspace
-- SSH collab live
+No deps. Production ready.
 
